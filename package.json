@@ -1,0 +1,16 @@
+{
+  "name": "ics-generator",
+  "version": "1.0.0",
+  "description": "CLI tool to generate ICS calendar files from event data",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "ics-gen": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["ics", "calendar", "cli", "events"],
+  "author": "",
+  "license": "MIT"
+}
